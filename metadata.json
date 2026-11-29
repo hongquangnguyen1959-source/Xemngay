@@ -1,0 +1,6 @@
+{
+  "name": "Trạch Nhật Lục — Xem Ngày Giờ Tốt",
+  "description": "Ứng dụng chọn ngày giờ tốt căn bản theo 83 vụ việc, chấm điểm Nhị Thập Bát Tú, Thập Nhị Trực, Thần Sát theo tiết khí, so đối tuổi gia chủ và xếp hạng 6 giờ Hoàng Đạo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
